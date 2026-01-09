@@ -39,6 +39,9 @@ export function Hero() {
             <Button asChild size="lg" variant="accent">
               <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
             </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href="#how-it-works">Saber Mais</Link>
+            </Button>
           </div>
         </div>
       </div>
