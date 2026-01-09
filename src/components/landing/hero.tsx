@@ -8,16 +8,6 @@ export function Hero() {
 
   return (
     <section className="relative w-full py-20 md:py-32 bg-card overflow-hidden">
-       {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          fill
-          className="object-cover opacity-10"
-          data-ai-hint={heroImage.imageHint}
-          priority
-        />
-      )}
       <div className="container relative z-10">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl font-headline font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
@@ -38,9 +28,6 @@ export function Hero() {
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Button asChild size="lg" variant="accent">
               <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <Link href="#how-it-works">Saber Mais</Link>
             </Button>
           </div>
         </div>
