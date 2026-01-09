@@ -33,7 +33,7 @@ export function Hero() {
              </p>
            </div>
           <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent hover:text-accent-foreground border-2 rounded-full">
+            <Button asChild size="lg" variant="accent" className="rounded-full">
               <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
             </Button>
           </div>
