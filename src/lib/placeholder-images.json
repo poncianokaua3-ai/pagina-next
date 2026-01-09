@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A cheerful parent and child learning together at home.",
+      "imageUrl": "https://images.unsplash.com/photo-1763639700393-40dce26b6eb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFyZW50JTIwY2hpbGQlMjBsZWFybmluZ3xlbnwwfHx8fDE3Njc5OTI3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent child learning"
+    },
+    {
+      "id": "kitchen_routine",
+      "description": "A bright and clean kitchen environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1682888813913-e13f18692019?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2Nzk0ODkzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "bathroom_routine",
+      "description": "A modern and tidy bathroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2Rlcm4lMjBiYXRocm9vbXxlbnwwfHx8fDE3Njc4NzY0Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern bathroom"
+    },
+    {
+      "id": "bedroom_routine",
+      "description": "A cozy child's bedroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1597023858048-16e0883ef28a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGlsZCUyMGJlZHJvb218ZW58MHx8fHwxNzY3OTkyNzExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child bedroom"
+    },
+    {
+      "id": "community_banner",
+      "description": "Diverse group of parents talking and smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1597524624057-0a3cba4d77b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaXZlcnNlJTIwcGFyZW50c3xlbnwwfHx8fDE3Njc5OTI3MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diverse parents"
+    }
+  ]
 }

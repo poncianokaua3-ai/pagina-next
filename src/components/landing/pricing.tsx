@@ -1,0 +1,96 @@
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Check } from 'lucide-react';
+import Link from 'next/link';
+
+const baseFeatures = [
+    "Guia principal em PDF",
+    "Método da Rotina Ativa por Ambientes",
+    "Guias práticos de aplicação",
+    "Acesso imediato ao material"
+];
+
+const completeFeatures = [
+    "Todos os bônus inclusos",
+    "Frases Prontas para Pais",
+    "Como Motivar a Criança",
+    "Rotina Pronta para Pais Sem Tempo",
+    "Guia de Erros Comuns",
+    "Checklist de Progresso"
+];
+
+
+export function Pricing() {
+  return (
+    <section id="pricing" className="py-20 sm:py-32">
+      <div className="container">
+        <div className="text-center">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+            Escolha a melhor opção para você
+          </h2>
+          <p className="mt-4 text-lg text-muted-foreground">
+            Comece hoje a transformar a rotina da sua casa em um ambiente de aprendizado.
+          </p>
+        </div>
+        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
+            <Card>
+                <CardHeader>
+                    <CardTitle className="font-headline">Plano Básico</CardTitle>
+                    <CardDescription>Ideal para quem quer começar agora, de forma simples.</CardDescription>
+                    <div className="pt-4">
+                        <span className="text-4xl font-bold">R$ 17,90</span>
+                        <span className="text-muted-foreground"> / pagamento único</span>
+                    </div>
+                </CardHeader>
+                <CardContent className="space-y-2">
+                    {baseFeatures.map(feature => (
+                        <div key={feature} className="flex items-center gap-2">
+                            <Check className="h-4 w-4 text-primary" />
+                            <span className="text-muted-foreground">{feature}</span>
+                        </div>
+                    ))}
+                </CardContent>
+                <CardFooter>
+                    <Button asChild className="w-full" variant="outline">
+                        <Link href="#">Quero o Plano Básico</Link>
+                    </Button>
+                </CardFooter>
+            </Card>
+            <Card className="border-accent ring-2 ring-accent">
+                <CardHeader>
+                    <div className="flex justify-between items-center">
+                        <CardTitle className="font-headline">Plano Completo</CardTitle>
+                        <div className="text-xs font-semibold bg-accent text-accent-foreground px-2 py-1 rounded-full">MAIS ESCOLHIDO</div>
+                    </div>
+                    <CardDescription>A opção mais segura para quem quer clareza e continuidade.</CardDescription>
+                    <div className="pt-4">
+                        <span className="text-4xl font-bold">R$ 27,90</span>
+                        <span className="text-muted-foreground"> / pagamento único</span>
+                    </div>
+                </CardHeader>
+                <CardContent className="space-y-2">
+                    {baseFeatures.map(feature => (
+                        <div key={feature} className="flex items-center gap-2">
+                            <Check className="h-4 w-4 text-primary" />
+                            <span className="text-muted-foreground">{feature}</span>
+                        </div>
+                    ))}
+                     <div className="font-bold pt-2">+ Todos os bônus:</div>
+                     {completeFeatures.map(feature => (
+                        <div key={feature} className="flex items-center gap-2">
+                            <Check className="h-4 w-4 text-accent" />
+                            <span className="text-muted-foreground">{feature}</span>
+                        </div>
+                    ))}
+                </CardContent>
+                <CardFooter>
+                     <Button asChild className="w-full" variant="accent">
+                        <Link href="#">Quero o Plano Completo</Link>
+                    </Button>
+                </CardFooter>
+            </Card>
+        </div>
+      </div>
+    </section>
+  );
+}
