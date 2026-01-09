@@ -4,8 +4,6 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero');
-
   return (
     <section className="relative w-full py-20 md:py-32 bg-card overflow-hidden">
       <div className="container relative z-10">
@@ -26,7 +24,7 @@ export function Hero() {
              </p>
            </div>
           <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg" variant="accent">
+            <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent hover:text-accent-foreground border-2">
               <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
             </Button>
           </div>
