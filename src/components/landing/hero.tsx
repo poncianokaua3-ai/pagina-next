@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 export function Hero() {
   return (
-    <section className="relative w-full py-20 md:py-32 bg-card overflow-hidden">
+    <section className="relative w-full pt-12 pb-20 md:pt-20 md:pb-32 bg-card overflow-hidden">
       <div className="container relative z-10">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl font-headline font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
