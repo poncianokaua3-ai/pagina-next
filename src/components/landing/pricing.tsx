@@ -11,12 +11,11 @@ const baseFeatures = [
 ];
 
 const completeFeatures = [
-    "Todos os bônus inclusos",
-    "Frases Prontas para Pais",
-    "Como Motivar a Criança",
-    "Rotina Pronta para Pais Sem Tempo",
-    "Guia de Erros Comuns",
-    "Checklist de Progresso"
+    "Bônus 1 — Frases Prontas para Pais que Não Falam Inglês",
+    "Bônus 2 — Como Motivar a Criança Sem Forçar",
+    "Bônus 3 — Rotina Pronta para Pais Sem Tempo",
+    "Bônus 4 — Erros Comuns que Fazem a Criança Rejeitar o Inglês",
+    "Bônus 5 — Checklist de Progresso da Criança"
 ];
 
 
@@ -66,16 +65,16 @@ export function Pricing() {
                     </div>
                 </CardHeader>
                 <CardContent className="space-y-2">
-                    {baseFeatures.map(feature => (
+                    {baseFeatures.slice(0, 3).map(feature => (
                         <div key={feature} className="flex items-center gap-2">
-                            <Check className="h-4 w-4 text-primary" />
+                            <Check className="h-4 w-4" />
                             <span className="text-muted-foreground">{feature}</span>
                         </div>
                     ))}
-                     <div className="font-bold pt-2">+ Todos os bônus:</div>
+                     <div className="font-bold pt-2">+ Todos os bônus abaixo:</div>
                      {completeFeatures.map(feature => (
-                        <div key={feature} className="flex items-center gap-2">
-                            <Check className="h-4 w-4 text-accent" />
+                        <div key={feature} className="flex items-start gap-2">
+                            <Check className="h-4 w-4 mt-1 flex-shrink-0" />
                             <span className="text-muted-foreground">{feature}</span>
                         </div>
                     ))}
