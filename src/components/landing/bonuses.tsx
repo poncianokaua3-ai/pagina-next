@@ -17,7 +17,7 @@ const bonuses = [
   {
     title: 'Rotina Pronta para Pais Sem Tempo',
     description: 'Sugestões simples para encaixar o inglês mesmo nos dias corridos, quando a rotina sai do controle.',
-    image: 'https://picsum.photos/seed/bonus3/600/400',
+    image: 'https://i.ibb.co/Hp9dqxCf/Mockup-de-um-guia-di2.png',
   },
   {
     title: 'Erros Comuns que Fazem a Criança Rejeitar o Inglês',
