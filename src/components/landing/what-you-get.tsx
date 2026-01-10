@@ -10,7 +10,7 @@ const deliverables = [
   {
     icon: <Home className="h-6 w-6 text-primary" />,
     title: 'Guia da Rotina Ativa por Ambientes',
-    description: 'A estrutura completa do método, com orientações claras para aplicar o inglês na cozinha, banheiro, quarto e mais.',
+    description: 'Você recebe a estrutura completa do Método da Rotina Ativa por Ambientes, com orientações claras para aplicar o inglês em cada espaço da casa, como:\nCozinha\nBanheiro\nQuarto\nMomentos do dia a dia\n\nTudo pensado para que o inglês entre na vida da criança sem virar aula.',
   },
   {
     icon: <Puzzle className="h-6 w-6 text-primary" />,
@@ -49,7 +49,7 @@ export function WhatYouGet() {
                   <CardTitle className="font-headline text-lg">{item.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground">{item.description}</p>
+                  <p className="text-muted-foreground whitespace-pre-line">{item.description}</p>
                 </CardContent>
               </Card>
             ))}
