@@ -38,6 +38,14 @@ export function Pricing() {
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
             <Card className="flex flex-col">
+                <Image 
+                    src="https://i.ibb.co/B2YJC0Ym/Mockup-completo-e-pr.png"
+                    alt="Mockup do Plano Básico"
+                    width={600}
+                    height={400}
+                    className="rounded-t-lg object-cover"
+                    data-ai-hint="product mockup"
+                />
                 <CardHeader>
                     <CardTitle className="font-headline" style={{ color: '#3A6EA5' }}>Plano Básico</CardTitle>
                     <CardDescription>Ideal para quem quer começar agora, de forma simples.</CardDescription>
