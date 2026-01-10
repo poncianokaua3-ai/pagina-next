@@ -7,7 +7,7 @@ const bonuses = [
   {
     title: 'Frases Prontas para Pais que Não Falam Inglês',
     description: 'Um guia com frases simples para usar no dia a dia, sem precisar montar frases ou ter medo de falar errado.',
-    image: 'https://i.ibb.co/xSKCmySV/Mockup-de-um-guia-di.png',
+    image: 'https://picsum.photos/seed/bonus1/600/400',
   },
   {
     title: 'Como Motivar a Criança Sem Forçar',
