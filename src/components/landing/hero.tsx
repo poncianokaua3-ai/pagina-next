@@ -33,7 +33,7 @@ export function Hero() {
              </p>
            </div>
           <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg" variant="success" className="rounded-full">
+            <Button asChild size="lg" variant="success" className="rounded-full py-4 text-base">
               <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
             </Button>
           </div>
