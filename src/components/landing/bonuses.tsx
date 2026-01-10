@@ -22,7 +22,7 @@ const bonuses = [
   {
     title: 'Erros Comuns que Fazem a Criança Rejeitar o Inglês',
     description: 'Um guia direto sobre o que não fazer, mesmo com boa intenção, para evitar que a criança crie rejeição ao idioma.',
-    image: 'https://picsum.photos/seed/bonus4/600/400',
+    image: 'https://i.ibb.co/C5c8zd3J/Mockup-de-um-guia-di3.png',
   },
   {
     title: 'Checklist de Progresso da Criança',
