@@ -39,7 +39,6 @@ export function Bonuses() {
             E não é só isso. Você ainda leva...
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Ferramentas extras para garantir que sua jornada seja ainda mais simples e segura.
           </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
