@@ -15,7 +15,7 @@ Aviso Legal: Todos os direitos sobre a obra “Inglês Sem Saber Inglês” são
           </Link>
         </div>
         <p className="whitespace-pre-line max-w-4xl mx-auto">{content}</p>
-        <p className="mt-8">© {new Date().getFullYear()} LinguaCasa. Todos os direitos reservados.</p>
+        <p className="mt-8">© {new Date().getFullYear()}. Todos os direitos reservados.</p>
       </div>
     </footer>
   );
