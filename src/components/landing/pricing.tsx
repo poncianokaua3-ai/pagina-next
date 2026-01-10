@@ -32,7 +32,7 @@ export function Pricing() {
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
             <Card className="flex flex-col">
                 <Image 
-                    src="https://picsum.photos/seed/oferta-basica/600/400"
+                    src="https://i.ibb.co/B2YJC0Ym/Mockup-completo-e-pr.png"
                     alt="Mockup do Plano Básico"
                     width={600}
                     height={400}
