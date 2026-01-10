@@ -20,7 +20,7 @@ export function Hero() {
           </h1>
           <div className="mt-8">
             <Image
-              src="https://picsum.photos/seed/hero-image/800/400"
+              src="https://i.ibb.co/NddLcghc/Acesso-Imediato.png"
               alt="Pai ensinando filho"
               width={800}
               height={400}
