@@ -28,9 +28,6 @@ export function Pricing() {
           <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
             Escolha a melhor opção para você
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Comece hoje a transformar a rotina da sua casa em um ambiente de aprendizado.
-          </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
             <Card>
