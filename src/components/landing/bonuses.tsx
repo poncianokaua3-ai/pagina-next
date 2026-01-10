@@ -12,7 +12,7 @@ const bonuses = [
   {
     title: 'Como Motivar a Criança Sem Forçar',
     description: 'Um mini guia para manter o interesse da criança sem cobrança, pressão ou transformar o aprendizado em obrigação.',
-    image: 'https://picsum.photos/seed/bonus2/600/400',
+    image: 'https://i.ibb.co/8MSn18H/bonus2.png',
   },
   {
     title: 'Rotina Pronta para Pais Sem Tempo',
