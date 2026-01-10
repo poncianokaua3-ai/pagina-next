@@ -27,7 +27,7 @@ const bonuses = [
   {
     title: 'Checklist de Progresso da Criança',
     description: 'Um material simples para acompanhar pequenas evoluções reais, sem testes, cobranças e sem pressão.',
-    image: 'https://picsum.photos/seed/bonus5/600/400',
+    image: 'https://i.ibb.co/gZrkFDyR/Mockup-de-um-guia-di4.png',
   },
 ];
 
