@@ -7,8 +7,11 @@ body {
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
   :root {
-    --background: 0 0% 98%;
+    --background: 30 50% 98%;
     --foreground: 0 0% 29%;
     --card: 33 20% 94%;
     --card-foreground: 0 0% 29%;
