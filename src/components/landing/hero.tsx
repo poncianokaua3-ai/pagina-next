@@ -1,8 +1,16 @@
+'use client';
+
 import { Button } from '@/components/ui/button';
-import Link from 'next/link';
 import Image from 'next/image';
 
 export function Hero() {
+  const handleScrollToPricing = () => {
+    const pricingSection = document.getElementById('pricing');
+    if (pricingSection) {
+      pricingSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="relative w-full pt-12 pb-20 md:pt-20 md:pb-32 bg-card overflow-hidden">
       <div className="container relative z-10">
@@ -33,8 +41,8 @@ export function Hero() {
              </p>
            </div>
           <div className="mt-10 flex items-center justify-center gap-x-6">
-            <Button asChild size="lg" variant="accent" className="rounded-full">
-              <Link href="#pricing">Quero ensinar inglês sem saber inglês</Link>
+            <Button onClick={handleScrollToPricing} size="lg" variant="accent" className="rounded-full">
+              Quero ensinar inglês sem saber inglês
             </Button>
           </div>
         </div>
