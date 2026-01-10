@@ -1,5 +1,6 @@
 import { FileText, Home, Puzzle, Clock, Sparkles } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import Image from 'next/image';
 
 const deliverables = [
   {
@@ -32,9 +33,16 @@ export function WhatYouGet() {
           <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             O que você vai receber
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Um conjunto de ferramentas completo para você começar hoje mesmo, com total segurança.
-          </p>
+          <div className="mt-8 max-w-3xl mx-auto">
+            <Image
+              src="https://picsum.photos/seed/what-you-get/800/450"
+              alt="Materiais do curso"
+              width={800}
+              height={450}
+              className="rounded-lg shadow-lg"
+              data-ai-hint="course materials mockup"
+            />
+          </div>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
             {deliverables.map((item) => (
