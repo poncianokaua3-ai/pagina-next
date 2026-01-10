@@ -70,7 +70,7 @@ export function Pricing() {
             </Card>
             <Card className="border-accent ring-2 ring-accent flex flex-col">
                  <Image 
-                    src="https://i.ibb.co/NddLcgh/Acesso-Imediato.png"
+                    src="https://i.ibb.co/NddLcghc/Acesso-Imediato.png"
                     alt="Mockup do Plano Completo com todos os bônus"
                     width={600}
                     height={400}
