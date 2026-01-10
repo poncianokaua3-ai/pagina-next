@@ -36,6 +36,13 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  devIndicators: {
+    // This is the correct configuration to resolve the cross-origin issue.
+    // The value should be an array of strings.
+    allowedDevOrigins: [
+        'https://6000-firebase-studio-1767992019642.cluster-xvr5pmatm5a4gx76fmat6kxt6o.cloudworkstations.dev'
+    ],
+  },
 };
 
 export default nextConfig;
