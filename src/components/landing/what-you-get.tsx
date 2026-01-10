@@ -18,14 +18,9 @@ const deliverables = [
     description: 'Materiais simples e organizados para você saber exatamente o que fazer em cada momento, sem precisar improvisar.',
   },
   {
-    icon: <Sparkles className="h-6 w-6 text-primary" />,
-    title: 'Guia de Frases Prontas por Situação',
-    description: 'Frases organizadas por situações do dia a dia, para que você saiba o que expor ao seu filho, sem criar nada do zero.',
-  },
-  {
     icon: <Clock className="h-6 w-6 text-primary" />,
-    title: 'Plano de Aplicação de 4 Semanas',
-    description: 'Um plano prático para aplicar o método de forma leve e progressiva, respeitando o ritmo da criança e trazendo resultados visíveis.',
+    title: 'Execução Simples e Sem Tempo Extra',
+    description: 'Todo o conteúdo foi criado para encaixar na rotina que você já vive, sem exigir horários fixos, planejamento complexo ou estudo prévio.',
   },
 ];
 
@@ -41,7 +36,7 @@ export function WhatYouGet() {
             Um conjunto de ferramentas completo para você começar hoje mesmo, com total segurança.
           </p>
         </div>
-        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
             {deliverables.map((item) => (
               <Card key={item.title} className="bg-card/50">
                 <CardHeader className="flex flex-row items-center gap-4">
@@ -56,7 +51,7 @@ export function WhatYouGet() {
         </div>
         <div className="mt-16 text-center">
             <p className="text-xl font-semibold text-foreground/90 bg-accent/10 p-4 rounded-lg inline-block">
-            Você não recebe um “curso de inglês”. Você recebe um jeito novo de ensinar.
+            Você não recebe um “curso de inglês”. Você recebe um jeito novo de ensinar, que respeita o tempo da criança — e o seu.
             </p>
         </div>
       </div>
