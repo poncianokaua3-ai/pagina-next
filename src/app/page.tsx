@@ -8,11 +8,13 @@ import { Pricing } from '@/components/landing/pricing';
 import { Guarantee } from '@/components/landing/guarantee';
 import { Faq } from '@/components/landing/faq';
 import { Comparison } from '@/components/landing/comparison';
+import { MaterialsPreview } from '@/components/landing/materials-preview';
 
 export default function Home() {
   return (
     <>
       <Hero />
+      <MaterialsPreview />
       <HowItWorks />
       <Comparison />
       <Benefits />
