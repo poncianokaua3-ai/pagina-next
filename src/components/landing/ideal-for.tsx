@@ -22,10 +22,6 @@ const idealPoints = [
     title: "Ver seu filho aprender de forma leve e divertida",
     description: "Sem forçar, sem corrigir o tempo todo. A criança aprende brincando, ouvindo e repetindo naturalmente.",
   },
-  {
-    title: "Sentir que agora você está fazendo a coisa certa",
-    description: "A sensação de alívio de quem finalmente começou do jeito certo — e vê resultado.",
-  },
 ];
 
 export function IdealFor() {
