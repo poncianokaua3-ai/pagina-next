@@ -1,13 +1,19 @@
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Check, X } from "lucide-react";
 
-const comparisonData = [
-  { feature: "Custo", linguacasa: "Acessível", school: "Alto", tutor: "Muito Alto" },
-  { feature: "Tempo", linguacasa: "Na sua rotina", school: "Horários fixos", tutor: "Horários fixos" },
-  { feature: "Pressão na Criança", linguacasa: "Zero", school: "Alta", tutor: "Média" },
-  { feature: "Pais Sabem Inglês?", linguacasa: "Não precisa", school: "Recomendado", tutor: "Recomendado" },
-  { feature: "Tipo de Aprendizado", linguacasa: "Natural e divertido", school: "Estruturado", tutor: "Estruturado" },
-  { feature: "Ambiente", linguacasa: "Conforto de casa", school: "Sala de aula", tutor: "Em casa" },
+const traditionalMethod = [
+    "Depende de aula, horário fixo e disciplina",
+    "Coloca a criança em “modo estudo” cedo demais",
+    "Faz o pai depender de alguém que fale inglês",
+    "Muitas vezes gera resistência, tédio ou pressão",
+    "O inglês vira obrigação, não algo natural",
+];
+
+const linguaCasaMethod = [
+    "Usa a rotina que a criança já vive",
+    "Não exige aula, nem tempo extra",
+    "Funciona mesmo que o pai não fale inglês",
+    "Respeita o ritmo natural da criança",
+    "O inglês vira parte da vida — não uma cobrança",
 ];
 
 export function Comparison() {
@@ -16,35 +22,37 @@ export function Comparison() {
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
-            Por que este método é diferente de tudo?
+            O jeito comum de ensinar inglês × O jeito que respeita a criança
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Veja como o LinguaCasa se compara às soluções tradicionais e entenda por que ele funciona para famílias como a sua.
-          </p>
         </div>
-        <div className="mt-16">
-          <div className="rounded-xl border bg-card/50 shadow-lg overflow-hidden">
-            <Table>
-              <TableHeader>
-                <TableRow className="hover:bg-transparent">
-                  <TableHead className="w-[200px] text-base">Característica</TableHead>
-                  <TableHead className="text-center bg-primary/10 text-primary text-base">LinguaCasa</TableHead>
-                  <TableHead className="text-center text-base">Escola de Inglês</TableHead>
-                  <TableHead className="text-center text-base">Professor Particular</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {comparisonData.map((row) => (
-                  <TableRow key={row.feature}>
-                    <TableCell className="font-medium">{row.feature}</TableCell>
-                    <TableCell className="text-center bg-primary/5 font-semibold text-primary">{row.linguacasa}</TableCell>
-                    <TableCell className="text-center text-muted-foreground">{row.school}</TableCell>
-                    <TableCell className="text-center text-muted-foreground">{row.tutor}</TableCell>
-                  </TableRow>
-                ))}
-              </TableBody>
-            </Table>
-          </div>
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+            <div className="rounded-lg border bg-card/50 p-6 shadow-sm">
+                <h3 className="text-xl font-headline font-bold text-center mb-6">❌ Jeito tradicional de ensinar inglês</h3>
+                <ul className="space-y-4">
+                    {traditionalMethod.map((item, index) => (
+                        <li key={index} className="flex items-start gap-3">
+                            <X className="h-5 w-5 text-destructive mt-1 flex-shrink-0" />
+                            <span className="text-muted-foreground">{item}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+             <div className="rounded-lg border-2 border-primary bg-primary/5 p-6 shadow-lg">
+                <h3 className="text-xl font-headline font-bold text-center text-primary mb-6">✅ Método da Rotina Ativa por Ambientes</h3>
+                <ul className="space-y-4">
+                    {linguaCasaMethod.map((item, index) => (
+                        <li key={index} className="flex items-start gap-3">
+                            <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                            <span className="text-foreground/90">{item}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </div>
+        <div className="mt-16 text-center max-w-3xl mx-auto space-y-6 text-foreground/80 text-lg">
+            <p className="font-semibold text-foreground/90 bg-accent/10 p-4 rounded-lg">Crianças não aprendem linguagem sentadas em uma cadeira. Elas aprendem vivendo, repetindo e associando.</p>
+            <p>Quando o inglês entra no contexto certo, o aprendizado acontece sem esforço.</p>
+            <p className="font-bold text-foreground">Não é sobre fazer mais. É sobre fazer do jeito certo para a idade certa.</p>
         </div>
       </div>
     </section>

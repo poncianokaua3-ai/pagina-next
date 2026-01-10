@@ -14,8 +14,8 @@ export default function Home() {
     <>
       <Hero />
       <HowItWorks />
-      <Benefits />
       <Comparison />
+      <Benefits />
       <IdealFor />
       <WhatYouGet />
       <Bonuses />
