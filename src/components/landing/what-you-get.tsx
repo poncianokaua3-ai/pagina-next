@@ -5,7 +5,7 @@ const deliverables = [
   {
     icon: <FileText className="h-6 w-6 text-primary" />,
     title: 'Guia Principal — Inglês Sem Saber Inglês',
-    description: 'Um guia prático e direto, com orientações simples para inserir o inglês na rotina de forma natural e segura.',
+    description: 'Um guia prático e direto, criado para pais que não falam inglês, com orientações simples para inserir o inglês na rotina da casa de forma natural, segura e sem medo de ensinar errado.',
   },
   {
     icon: <Home className="h-6 w-6 text-primary" />,
