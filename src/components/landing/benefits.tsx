@@ -14,7 +14,7 @@ export function Benefits() {
     <section className="py-20 sm:py-32 bg-card">
       <div className="container">
         <div className="lg:text-center">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             O que muda quando o inglês entra na rotina
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
@@ -26,7 +26,7 @@ export function Benefits() {
             {benefits.map((benefit, index) => (
               <div key={index} className="flex gap-4">
                 <div className="flex-shrink-0">
-                  <CheckCircle2 className="h-6 w-6 text-primary" />
+                  <CheckCircle2 className="h-6 w-6 text-accent" />
                 </div>
                 <p className="text-foreground/90">{benefit}</p>
               </div>

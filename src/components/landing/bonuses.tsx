@@ -30,7 +30,7 @@ export function Bonuses() {
       <div className="container">
         <div className="text-center">
           <Badge variant="accent" className="text-sm">Bônus Exclusivos</Badge>
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl mt-4">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl mt-4">
             E não é só isso. Você ainda leva...
           </h2>
         </div>

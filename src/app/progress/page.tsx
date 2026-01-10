@@ -6,7 +6,7 @@ export default function ProgressPage() {
     return (
       <div className="container py-12">
         <div className="max-w-3xl mx-auto text-center mb-12">
-          <h1 className="text-4xl font-bold font-headline">Acompanhamento de Progresso</h1>
+          <h1 className="text-4xl font-bold font-headline text-primary">Acompanhamento de Progresso</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             Acompanhe a evolução do seu filho de forma visual e comemore cada pequena conquista no aprendizado do inglês.
           </p>

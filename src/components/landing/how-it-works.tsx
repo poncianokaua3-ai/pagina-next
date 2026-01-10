@@ -3,7 +3,7 @@ import { CookingPot, Bath, BedDouble, Repeat, Smile, UserCheck, Sparkles } from 
 
 const steps = [
   {
-    icon: <Sparkles className="h-8 w-8 text-accent" />,
+    icon: <Sparkles className="h-8 w-8 text-primary" />,
     title: 'Cada ambiente ativa o inglês naturalmente',
     description: 'Em vez de sentar para “estudar”, o inglês entra nos lugares onde a criança já vive. O ambiente vira o “gatilho” do aprendizado.',
     examples: [
@@ -13,17 +13,17 @@ const steps = [
     ]
   },
   {
-    icon: <Repeat className="h-8 w-8 text-accent" />,
+    icon: <Repeat className="h-8 w-8 text-primary" />,
     title: 'A repetição acontece sem esforço',
     description: 'As palavras e frases se repetem naturalmente, todos os dias, nos mesmos contextos. Sem forçar e sem transformar em obrigação. É assim que crianças aprendem linguagem.',
   },
   {
-    icon: <Smile className="h-8 w-8 text-accent" />,
+    icon: <Smile className="h-8 w-8 text-primary" />,
     title: 'A criança aprende sem perceber',
     description: 'Para a criança, não é aula. É vida. Ela ouve, associa, repete e começa a reconhecer palavras sem sentir que está estudando inglês.',
   },
   {
-    icon: <UserCheck className="h-8 w-8 text-accent" />,
+    icon: <UserCheck className="h-8 w-8 text-primary" />,
     title: 'Você apenas segue o material',
     description: 'Você não precisa montar frases, saber inglês ou improvisar. O método te mostra o que fazer em cada momento, de forma simples e segura.',
   },
@@ -34,7 +34,7 @@ export function HowItWorks() {
     <section id="how-it-works" className="py-20 sm:py-32">
       <div className="container">
         <div className="text-center">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             Como seu filho aprende inglês sem você saber inglês
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">

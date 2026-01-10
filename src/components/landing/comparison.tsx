@@ -21,7 +21,7 @@ export function Comparison() {
     <section className="py-20 sm:py-32">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             O jeito comum de ensinar inglês × O jeito que respeita a criança
           </h2>
         </div>
@@ -42,7 +42,7 @@ export function Comparison() {
                 <ul className="space-y-4">
                     {linguaCasaMethod.map((item, index) => (
                         <li key={index} className="flex items-start gap-3">
-                            <Check className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                            <Check className="h-5 w-5 text-accent mt-1 flex-shrink-0" />
                             <span className="text-foreground/90">{item}</span>
                         </li>
                     ))}

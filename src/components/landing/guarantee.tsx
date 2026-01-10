@@ -6,10 +6,10 @@ export function Guarantee() {
       <div className="container">
         <div className="max-w-3xl mx-auto flex flex-col md:flex-row items-center text-center md:text-left gap-8">
           <div className="flex-shrink-0">
-            <ShieldCheck className="h-24 w-24 text-primary" />
+            <ShieldCheck className="h-24 w-24 text-accent" />
           </div>
           <div>
-            <h2 className="text-3xl font-headline font-bold text-foreground">
+            <h2 className="text-3xl font-headline font-bold text-primary">
               Garantia de 7 Dias — Risco Zero
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">

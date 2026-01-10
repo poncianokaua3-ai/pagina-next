@@ -16,7 +16,7 @@ const chartData = [
 const chartConfig = {
   words: {
     label: "Palavras",
-    color: "hsl(var(--primary))",
+    color: "hsl(var(--secondary))",
   },
   phrases: {
     label: "Frases",
@@ -30,7 +30,7 @@ export function ProgressTrackerClient() {
       <CardHeader>
         <CardTitle>Evolução Semanal</CardTitle>
         <CardDescription>Palavras e frases aprendidas ao longo do tempo.</CardDescription>
-      </CardHeader>
+      </Header>
       <CardContent>
         <ChartContainer config={chartConfig} className="min-h-[300px] w-full">
           <BarChart accessibilityLayer data={chartData}>

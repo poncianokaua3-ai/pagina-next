@@ -29,7 +29,7 @@ export function WhatYouGet() {
     <section id="features" className="py-20 sm:py-32">
       <div className="container">
         <div className="text-center">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             O que você vai receber
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">

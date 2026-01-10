@@ -40,7 +40,7 @@ export default function CommunityPage() {
     <div className="container py-12">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold font-headline">Comunidade LinguaCasa</h1>
+          <h1 className="text-4xl font-bold font-headline text-primary">Comunidade LinguaCasa</h1>
           <p className="mt-4 text-lg text-muted-foreground">
             Um espaço para conectar, compartilhar dicas e tirar dúvidas com outros pais que estão na mesma jornada que você.
           </p>

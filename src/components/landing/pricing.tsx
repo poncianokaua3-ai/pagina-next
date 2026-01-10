@@ -24,7 +24,7 @@ export function Pricing() {
     <section id="pricing" className="py-20 sm:py-32">
       <div className="container">
         <div className="text-center">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             Escolha a melhor opção para você
           </h2>
         </div>
@@ -41,7 +41,7 @@ export function Pricing() {
                 <CardContent className="space-y-2">
                     {baseFeatures.map(feature => (
                         <div key={feature} className="flex items-center gap-2">
-                            <Check className="h-4 w-4 text-primary" />
+                            <Check className="h-4 w-4 text-accent" />
                             <span className="text-muted-foreground">{feature}</span>
                         </div>
                     ))}
@@ -65,12 +65,18 @@ export function Pricing() {
                     </div>
                 </CardHeader>
                 <CardContent className="space-y-2">
-                    {baseFeatures.slice(0, 3).map(feature => (
-                        <div key={feature} className="flex items-center gap-2">
-                            <Check className="h-4 w-4" />
-                            <span className="text-muted-foreground">{feature}</span>
-                        </div>
-                    ))}
+                     <div className="flex items-center gap-2">
+                        <Check className="h-4 w-4" />
+                        <span className="text-muted-foreground">Guia principal em PDF</span>
+                    </div>
+                     <div className="flex items-center gap-2">
+                        <Check className="h-4 w-4" />
+                        <span className="text-muted-foreground">Método da Rotina Ativa por Ambientes</span>
+                    </div>
+                     <div className="flex items-center gap-2">
+                        <Check className="h-4 w-4" />
+                        <span className="text-muted-foreground">Guias práticos de aplicação</span>
+                    </div>
                      <div className="font-bold pt-2">+ Todos os bônus abaixo:</div>
                      {completeFeatures.map(feature => (
                         <div key={feature.text} className="flex items-start justify-between gap-2">

@@ -29,7 +29,7 @@ export function IdealFor() {
     <section className="py-20 sm:py-32 bg-card">
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-3xl font-headline font-bold tracking-tight text-primary sm:text-4xl">
             Este método é ideal para você que deseja:
           </h2>
         </div>
