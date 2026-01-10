@@ -1,4 +1,7 @@
+'use client';
+
 import { CheckCircle2 } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 const benefits = [
   'Seu filho começa a reconhecer palavras e frases em inglês naturalmente, sem pressão ou cobrança.',
@@ -10,6 +13,13 @@ const benefits = [
 ];
 
 export function Benefits() {
+    const handleScrollToPricing = () => {
+    const pricingSection = document.getElementById('pricing');
+    if (pricingSection) {
+      pricingSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="py-20 sm:py-32 bg-card">
       <div className="container">
@@ -37,6 +47,11 @@ export function Benefits() {
             <p className="text-lg font-semibold text-primary-foreground bg-primary p-4 rounded-lg inline-block">
                 Porque quando o inglês entra cedo, não vira trauma. Vira algo normal.
             </p>
+        </div>
+        <div className="mt-16 text-center">
+            <Button onClick={handleScrollToPricing} size="lg" variant="accent" className="rounded-full">
+              Quero ver essa mudança
+            </Button>
         </div>
       </div>
     </section>

@@ -1,5 +1,8 @@
+'use client';
+
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { CookingPot, Bath, BedDouble, Repeat, Smile, UserCheck, Sparkles } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 const steps = [
   {
@@ -30,6 +33,13 @@ const steps = [
 ];
 
 export function HowItWorks() {
+    const handleScrollToPricing = () => {
+    const pricingSection = document.getElementById('pricing');
+    if (pricingSection) {
+      pricingSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="how-it-works" className="py-20 sm:py-32">
       <div className="container">
@@ -68,6 +78,11 @@ export function HowItWorks() {
             <p className="text-xl font-semibold text-foreground/90 bg-accent/10 p-4 rounded-lg inline-block">
                 Resultado: O inglês deixa de ser algo distante e passa a fazer parte da rotina — do jeito mais natural possível.
             </p>
+        </div>
+        <div className="mt-16 text-center">
+            <Button onClick={handleScrollToPricing} size="lg" variant="accent" className="rounded-full">
+              Quero começar agora
+            </Button>
         </div>
       </div>
     </section>

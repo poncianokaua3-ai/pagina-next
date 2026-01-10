@@ -1,4 +1,7 @@
+'use client';
+
 import { Check, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const traditionalMethod = [
     "Depende de aula, horário fixo e disciplina",
@@ -17,6 +20,13 @@ const linguaCasaMethod = [
 ];
 
 export function Comparison() {
+    const handleScrollToPricing = () => {
+    const pricingSection = document.getElementById('pricing');
+    if (pricingSection) {
+      pricingSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="py-20 sm:py-32">
       <div className="container">
@@ -53,6 +63,11 @@ export function Comparison() {
             <p className="font-semibold text-foreground/90 bg-accent/10 p-4 rounded-lg">Crianças não aprendem linguagem sentadas em uma cadeira. Elas aprendem vivendo, repetindo e associando.</p>
             <p>Quando o inglês entra no contexto certo, o aprendizado acontece sem esforço.</p>
             <p className="font-bold text-foreground">Não é sobre fazer mais. É sobre fazer do jeito certo para a idade certa.</p>
+        </div>
+        <div className="mt-16 text-center">
+            <Button onClick={handleScrollToPricing} size="lg" variant="accent" className="rounded-full">
+              Quero o jeito que respeita meu filho
+            </Button>
         </div>
       </div>
     </section>
