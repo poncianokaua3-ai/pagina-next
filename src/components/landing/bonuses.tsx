@@ -38,17 +38,17 @@ export function Bonuses() {
           <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl mt-4">
             E não é só isso. Você ainda leva...
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-          </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
           {bonuses.map((bonus, index) => (
             <div key={index} className="flex gap-6 items-start">
               <div className="flex-shrink-0 p-3 bg-accent/10 rounded-full">
-                {bonus.icon}
+                <Gift className="h-6 w-6 text-accent" />
               </div>
               <div>
-                <h3 className="text-lg font-headline font-semibold text-foreground">{bonus.title}</h3>
+                <h3 className="text-lg font-headline font-semibold text-foreground">
+                  Bônus #{index + 1}: {bonus.title}
+                </h3>
                 <p className="mt-1 text-muted-foreground">{bonus.description}</p>
               </div>
             </div>
