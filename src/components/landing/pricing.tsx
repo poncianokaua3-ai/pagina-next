@@ -21,6 +21,13 @@ const completeFeatures = [
 
 
 export function Pricing() {
+  const handleScrollToPricing = () => {
+    const pricingSection = document.getElementById('pricing');
+    if (pricingSection) {
+      pricingSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="pricing" className="py-20 sm:py-32">
       <div className="container">
