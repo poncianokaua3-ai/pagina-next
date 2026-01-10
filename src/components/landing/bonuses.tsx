@@ -1,26 +1,33 @@
 import { Gift } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import Image from 'next/image';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const bonuses = [
   {
     title: 'Frases Prontas para Pais que Não Falam Inglês',
     description: 'Um guia com frases simples para usar no dia a dia, sem precisar montar frases ou ter medo de falar errado.',
+    image: 'https://picsum.photos/seed/bonus1/600/400',
   },
   {
     title: 'Como Motivar a Criança Sem Forçar',
     description: 'Um mini guia para manter o interesse da criança sem cobrança, pressão ou transformar o aprendizado em obrigação.',
+    image: 'https://picsum.photos/seed/bonus2/600/400',
   },
   {
     title: 'Rotina Pronta para Pais Sem Tempo',
-    description: 'Sugestões simples para encaixar o inglês mesmo nos dias corrididos, quando a rotina sai do controle.',
+    description: 'Sugestões simples para encaixar o inglês mesmo nos dias corridos, quando a rotina sai do controle.',
+    image: 'https://picsum.photos/seed/bonus3/600/400',
   },
   {
     title: 'Erros Comuns que Fazem a Criança Rejeitar o Inglês',
     description: 'Um guia direto sobre o que não fazer, mesmo com boa intenção, para evitar que a criança crie rejeição ao idioma.',
+    image: 'https://picsum.photos/seed/bonus4/600/400',
   },
   {
     title: 'Checklist de Progresso da Criança',
     description: 'Um material simples para acompanhar pequenas evoluções reais, sem testes, cobranças e sem pressão.',
+    image: 'https://picsum.photos/seed/bonus5/600/400',
   },
 ];
 
@@ -34,19 +41,50 @@ export function Bonuses() {
             E não é só isso. Você ainda leva...
           </h2>
         </div>
-        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2">
-          {bonuses.map((bonus, index) => (
-            <div key={index} className="flex gap-6 items-start">
-              <div className="flex-shrink-0 p-3 bg-accent/10 rounded-full">
-                <Gift className="h-6 w-6 text-accent" />
-              </div>
-              <div>
-                <h3 className="text-lg font-headline font-semibold text-foreground">
-                  Bônus #{index + 1}: {bonus.title}
-                </h3>
-                <p className="mt-1 text-muted-foreground">{bonus.description}</p>
-              </div>
-            </div>
+        <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {bonuses.slice(0, 3).map((bonus, index) => (
+            <Card key={index} className="flex flex-col">
+               <Image
+                src={bonus.image}
+                alt={`Mockup do ${bonus.title}`}
+                width={600}
+                height={400}
+                className="rounded-t-lg object-cover"
+                data-ai-hint="product mockup"
+              />
+              <CardHeader>
+                <CardTitle className="text-lg font-headline font-semibold text-foreground flex items-center gap-2">
+                  <Gift className="h-5 w-5 text-accent flex-shrink-0" />
+                  <span>Bônus #{index + 1}: {bonus.title}</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <p className="text-muted-foreground">{bonus.description}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+         <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 md:col-start-2 lg:grid-cols-2 lg:col-start-2">
+          {bonuses.slice(3).map((bonus, index) => (
+             <Card key={index} className="flex flex-col md:max-w-md md:mx-auto lg:max-w-none">
+               <Image
+                src={bonus.image}
+                alt={`Mockup do ${bonus.title}`}
+                width={600}
+                height={400}
+                className="rounded-t-lg object-cover"
+                data-ai-hint="product mockup"
+              />
+              <CardHeader>
+                <CardTitle className="text-lg font-headline font-semibold text-foreground flex items-center gap-2">
+                  <Gift className="h-5 w-5 text-accent flex-shrink-0" />
+                  <span>Bônus #{index + 4}: {bonus.title}</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <p className="text-muted-foreground">{bonus.description}</p>
+              </CardContent>
+            </Card>
           ))}
         </div>
       </div>
