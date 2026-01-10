@@ -36,9 +36,6 @@ export function IdealFor() {
           <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
             Este método foi feito para você
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Se você se identifica com um ou mais destes pontos, o LinguaCasa é a solução que você procurava.
-          </p>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {idealPoints.map((point, index) => (
