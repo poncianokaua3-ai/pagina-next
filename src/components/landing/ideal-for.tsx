@@ -34,7 +34,7 @@ export function IdealFor() {
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
           <h2 className="text-3xl font-headline font-bold tracking-tight text-foreground sm:text-4xl">
-            Este método foi feito para você
+            Este método é ideal para você que deseja:
           </h2>
         </div>
         <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
