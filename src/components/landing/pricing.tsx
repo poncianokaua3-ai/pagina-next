@@ -32,7 +32,7 @@ export function Pricing() {
         <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto">
             <Card className="flex flex-col">
                 <Image 
-                    src="https://i.ibb.co/B2YJC0Ym/Mockup-completo-e-pr.png"
+                    src="https://i.ibb.co/B2YJCm/Mockup-completo-e-pr.png"
                     alt="Mockup do Plano Básico"
                     width={600}
                     height={400}
@@ -40,7 +40,7 @@ export function Pricing() {
                     data-ai-hint="product mockup simple"
                 />
                 <CardHeader>
-                    <CardTitle className="font-headline">Plano Básico</CardTitle>
+                    <CardTitle className="font-headline text-primary">Plano Básico</CardTitle>
                     <CardDescription>Ideal para quem quer começar agora, de forma simples.</CardDescription>
                     <div className="pt-4">
                         <span className="text-4xl font-bold">R$ 17,90</span>
@@ -63,7 +63,7 @@ export function Pricing() {
             </Card>
             <Card className="border-accent ring-2 ring-accent flex flex-col">
                  <Image 
-                    src="https://i.ibb.co/NddLcghc/Acesso-Imediato.png"
+                    src="https://i.ibb.co/NddLcgh/Acesso-Imediato.png"
                     alt="Mockup do Plano Completo com todos os bônus"
                     width={600}
                     height={400}
@@ -72,7 +72,7 @@ export function Pricing() {
                 />
                 <CardHeader>
                     <div className="flex justify-between items-center">
-                        <CardTitle className="font-headline">Plano Completo</CardTitle>
+                        <CardTitle className="font-headline text-primary">Plano Completo</CardTitle>
                         <div className="text-xs font-semibold bg-accent text-accent-foreground px-2 py-1 rounded-full">MAIS ESCOLHIDO</div>
                     </div>
                     <CardDescription>A opção mais segura para quem quer clareza e continuidade.</CardDescription>
