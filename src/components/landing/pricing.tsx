@@ -11,11 +11,11 @@ const baseFeatures = [
 ];
 
 const completeFeatures = [
-    "Bônus 1 — Frases Prontas para Pais que Não Falam Inglês",
-    "Bônus 2 — Como Motivar a Criança Sem Forçar",
-    "Bônus 3 — Rotina Pronta para Pais Sem Tempo",
-    "Bônus 4 — Erros Comuns que Fazem a Criança Rejeitar o Inglês",
-    "Bônus 5 — Checklist de Progresso da Criança"
+    { text: "Bônus 1 — Frases Prontas para Pais que Não Falam Inglês", value: "R$ 19,90" },
+    { text: "Bônus 2 — Como Motivar a Criança Sem Forçar", value: "R$ 19,90" },
+    { text: "Bônus 3 — Rotina Pronta para Pais Sem Tempo", value: "R$ 29,90" },
+    { text: "Bônus 4 — Erros Comuns que Fazem a Criança Rejeitar o Inglês", value: "R$ 19,90" },
+    { text: "Bônus 5 — Checklist de Progresso da Criança", value: "R$ 9,90" }
 ];
 
 
@@ -73,9 +73,12 @@ export function Pricing() {
                     ))}
                      <div className="font-bold pt-2">+ Todos os bônus abaixo:</div>
                      {completeFeatures.map(feature => (
-                        <div key={feature} className="flex items-start gap-2">
-                            <Gift className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
-                            <span className="text-muted-foreground">{feature.replace(/^✔\s*/, '')}</span>
+                        <div key={feature.text} className="flex items-start justify-between gap-2">
+                            <div className="flex items-start gap-2">
+                                <Gift className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
+                                <span className="text-muted-foreground">{feature.text.replace(/^✔\s*/, '')}</span>
+                            </div>
+                            <span className="text-muted-foreground line-through text-xs">{feature.value}</span>
                         </div>
                     ))}
                 </CardContent>
