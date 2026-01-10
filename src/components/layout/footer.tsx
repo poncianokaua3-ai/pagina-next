@@ -10,9 +10,8 @@ Aviso Legal: Todos os direitos sobre a obra “Inglês Sem Saber Inglês” são
     <footer className="bg-card py-12">
       <div className="container text-center text-sm text-muted-foreground">
         <div className="flex justify-center items-center gap-2 mb-4">
-          <BookHeart className="h-5 w-5 text-primary" />
           <Link href="/">
-            <span className="font-bold font-headline">LinguaCasa</span>
+            <BookHeart className="h-5 w-5 text-primary" />
           </Link>
         </div>
         <p className="whitespace-pre-line max-w-4xl mx-auto">{content}</p>
