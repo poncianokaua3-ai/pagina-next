@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check } from 'lucide-react';
+import { Check, Gift } from 'lucide-react';
 import Link from 'next/link';
 
 const baseFeatures = [
@@ -74,8 +74,8 @@ export function Pricing() {
                      <div className="font-bold pt-2">+ Todos os bônus abaixo:</div>
                      {completeFeatures.map(feature => (
                         <div key={feature} className="flex items-start gap-2">
-                            <Check className="h-4 w-4 mt-1 flex-shrink-0" />
-                            <span className="text-muted-foreground">{feature}</span>
+                            <Gift className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
+                            <span className="text-muted-foreground">{feature.replace(/^✔\s*/, '')}</span>
                         </div>
                     ))}
                 </CardContent>
