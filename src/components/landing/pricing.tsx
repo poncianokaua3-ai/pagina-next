@@ -64,7 +64,7 @@ export function Pricing() {
                 </CardContent>
                 <CardFooter>
                     <Button asChild className="w-full" style={{ backgroundColor: '#4FC590', color: 'white' }}>
-                        <Link href="#">Quero o Plano Básico</Link>
+                        <Link href="https://checkout.maisresultados.shop/VCCL1O8SCP31">Quero o Plano Básico</Link>
                     </Button>
                 </CardFooter>
             </Card>
@@ -114,7 +114,7 @@ export function Pricing() {
                 </CardContent>
                 <CardFooter>
                      <Button asChild className="w-full" variant="accent">
-                        <Link href="#">Quero o Plano Completo</Link>
+                        <Link href="https://checkout.maisresultados.shop/VCCL1O8SCP32">Quero o Plano Completo</Link>
                     </Button>
                 </CardFooter>
             </Card>
