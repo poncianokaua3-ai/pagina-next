@@ -16,18 +16,18 @@ import {
 
 const materials = [
   {
-    src: 'https://picsum.photos/seed/material1/1200/800',
-    alt: 'Material de exemplo 1',
+    src: 'https://i.ibb.co/5WZGPsR1/O-c-rebro-infantil-n-o-aprende-como-o-de-um-adulto.jpg',
+    alt: 'Material sobre como o cérebro infantil aprende',
     hint: 'learning material',
   },
   {
-    src: 'https://picsum.photos/seed/material2/1200/800',
-    alt: 'Material de exemplo 2',
+    src: 'https://i.ibb.co/kg7yy04z/O-c-rebro-infantil-n-o-aprende-como-o-de-um-adulto-1.jpg',
+    alt: 'Página do material sobre aprendizado infantil',
     hint: 'learning material',
   },
   {
-    src: 'https://picsum.photos/seed/material3/1200/800',
-    alt: 'Material de exemplo 3',
+    src: 'https://i.ibb.co/wFHjQW9y/O-c-rebro-infantil-n-o-aprende-como-o-de-um-adulto.png',
+    alt: 'Exemplo prático do material de ensino',
     hint: 'learning material',
   },
 ];
