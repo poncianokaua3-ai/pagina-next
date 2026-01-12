@@ -30,7 +30,7 @@ export function ProgressTrackerClient() {
       <CardHeader>
         <CardTitle>Evolução Semanal</CardTitle>
         <CardDescription>Palavras e frases aprendidas ao longo do tempo.</CardDescription>
-      </Header>
+      </CardHeader>
       <CardContent>
         <ChartContainer config={chartConfig} className="min-h-[300px] w-full">
           <BarChart accessibilityLayer data={chartData}>
