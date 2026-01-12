@@ -48,7 +48,7 @@ export function MaterialsPreview() {
         <div className="mt-16 flex justify-center">
           <Carousel
             plugins={[plugin.current]}
-            className="w-full max-w-4xl"
+            className="w-full max-w-lg"
             onMouseEnter={plugin.current.stop}
             onMouseLeave={plugin.current.reset}
           >
@@ -57,12 +57,12 @@ export function MaterialsPreview() {
                 <CarouselItem key={index}>
                   <div className="p-1">
                     <Card>
-                      <CardContent className="relative flex aspect-[3/2] items-center justify-center p-0">
+                      <CardContent className="relative flex aspect-[7/10] items-center justify-center p-0">
                          <Image
                             src={material.src}
                             alt={material.alt}
                             fill
-                            className="rounded-lg object-cover"
+                            className="rounded-lg object-contain"
                             data-ai-hint={material.hint}
                          />
                       </CardContent>
